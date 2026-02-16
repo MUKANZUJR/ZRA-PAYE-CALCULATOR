@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>ZRA PAYE Calculator</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="header-container">
+    <img src="ZRA-logo-01.png" alt="ZRA Logo" class="logo">
+    <h1>Zambia Revenue Authority</h1>
+  </div>
+</header>
+
+<nav class="bottom-nav">
+  <a href="#">HOME</a>
+  <a href="#">REGISTRATIONS</a>
+  <a href="#">BUSINESS</a>
+  <a href="#">CUSTOMS</a>
+  <a href="#">PUBLICATIONS</a>
+  <a href="#">STATISTICS</a>
+  <a href="#">TAX PORTAL</a>
+  <a href="#">TAX TOOLS</a>
+  <a href="#">SMART INVOICE</a>
+  <a href="#">TAXPAYER RELATIONS</a>
+</nav>
+
+<div class="container">
+  <h2>PAYE Calculator</h2>
+  <section class="input-section">
+    <form id="payeForm" novalidate>
+      <div class="input-group">
+        <label for="basicPay">Basic Pay (Kwacha)</label>
+        <input id="basicPay" type="number" placeholder="Enter Salary" min="0" step="0.01">
+      </div>
+      <div class="input-group">
+        <label for="allowances">Allowances (Kwacha)</label>
+        <input id="allowances" type="number" placeholder="Enter Allowances" min="0" step="0.01">
+         <p><strong>Gross/Taxable Pay:</strong> <span id="gross">K0.00</span></p>
+      </div>
+      <div class="input-group">
+        <label for="statContribution">Statutory Contribution (Kwacha)</label>
+        <input id="statContribution" type="number" placeholder="Enter Contribution" min="0" step="0.01">
+      </div>
+    </form>
+  </section>
+
+  <!-- Immediate results -->
+  <div class="quick-results">
+   
+    <p><strong>NAPSA (5%):</strong> <span id="napsa">K0.00</span></p>
+    <p><strong>National Health Insurance:</strong> <span id="nhi">K0.00</span></p>
+    <hr>
+    <p><strong>Total Contributions:</strong> <span id="contrib">K0.00</span></p>
+    <p><strong>Total Tax Deductions:</strong> <span id="tax">K0.00</span></p>
+    <p><strong>Total Deductions:</strong> <span id="deductions">K0.00</span></p>
+    <p class="net-salary"><strong>Net Salary:</strong> <span id="net">K0.00</span></p>
+  </div>
+
+  <!-- Tax Bands Table -->
+  <section class="tax-brackets">
+    <h3>PAYE TAX COMPUTATION BANDS 2026</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Tax Band</th>
+          <th>Chargeable Income</th>
+          <th>Tax Rate</th>
+          <th>Tax Due</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>First K5,100.00</td><td>0</td><td>0%</td><td>0</td></tr>
+        <tr><td>Next K5,100.01 - K7,100.00</td><td>0</td><td>20%</td><td>0</td></tr>
+        <tr><td>Next K7,100.01 - K8,200.00</td><td>0</td><td>30%</td><td>0</td></tr>
+        <tr><td>K8,200.01 and Above</td><td>0</td><td>37%</td><td>0</td></tr>
+      </tbody>
+    </table>
+    <button class="clear-btn" id="clearBtn">Clear</button>
+  </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

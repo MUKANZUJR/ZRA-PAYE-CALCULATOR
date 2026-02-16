@@ -1,0 +1,182 @@
+/* General page styling with background image */
+body {
+  font-family: "Open Sans", Arial, sans-serif;
+  margin: 0;
+  background: url("scientific-calculator.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: rgba(0,64,128,0.9);
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.logo {
+  height: 60px;
+  cursor: pointer;
+}
+header h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: bold;
+}
+/* Style the PAYE Calculator heading like a bordered card */
+h2 {
+  background: #b1aeae;       /* light gray background */
+  border: 1px solid #ccc;    /* gray border */
+  border-radius: 6px;        /* rounded corners */
+  padding: 12px 20px;        /* spacing inside */
+  font-size: 20px;
+  font-weight: bold;
+  color: #222;
+  text-align: center;        /* center the text */
+  box-shadow: 0 0 6px rgba(0,0,0,0.1); /* subtle shadow */
+  margin-bottom: 20px;       /* space below */
+}
+
+
+/* Bottom navigation bar */
+.bottom-nav {
+  background: #d4af37;
+  text-align: center;
+  padding: 12px;
+}
+.bottom-nav a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+.bottom-nav a:hover {
+  text-decoration: underline;
+}
+
+/* Calculator container */
+.container {
+  background: rgba(255,255,255,0.92);
+  margin: 30px auto;
+  padding: 25px;
+  width: 80%;
+  max-width: 900px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.25);
+  border-radius: 6px;
+}
+
+/* Section headings */
+h2 {
+  color: #222;
+  border-bottom: 2px solid #18191a;
+  padding-bottom: 5px;
+  font-size: 20px;
+}
+h3 {
+  color: #222;
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Input fields */
+.input-group {
+  margin-bottom: 20px;
+}
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #444;
+}
+input {
+  padding: 10px;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+input:focus {
+  outline: none;
+  border-color: #004080;
+  box-shadow: 0 0 0 2px rgba(0,64,128,0.2);
+}
+
+/* Quick results *//* Quick results */
+.quick-results {
+  background: #f8f9fa;
+  border-radius: 6px;
+  padding: 15px;
+  margin-top: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+.quick-results p {
+  display: flex;
+  justify-content: space-between; /* label left, value right */
+  margin: 8px 0;
+  font-size: 15px;
+}
+.quick-results strong {
+  color: #222;
+}
+.quick-results span {
+  font-weight: bold;
+  color: #000;
+}
+
+/* Net Salary highlighted with border */
+.quick-results .net-salary {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #d32f2f;
+  margin-top: 10px;
+  padding: 10px;
+  border: 1px solid #aaa;   /* gray border */
+  border-radius: 4px;
+  background:#b1aeae;         /* white background */
+  box-shadow: 0 0 6px rgba(0,0,0,0.1); /* subtle shadow */
+}
+
+/* Tax bands table */
+.tax-brackets table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+.tax-brackets td, .tax-brackets th {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+.tax-brackets tr:nth-child(even) {
+  background: #f9f9f9;
+}
+.tax-brackets tr:nth-child(odd) {
+  background: #fff;
+}
+
+/* Clear button */
+.clear-btn {
+  background: #004080;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+  display: block;
+  margin: 20px auto;
+}
+.clear-btn:hover {
+  background: #0066cc;
+}
